@@ -1,2 +1,12 @@
 # Python-projects-5
 This project contain three little programms 
+
+
+main1.py contain
+A python code to check if a number entered by the user is odd or even
+
+main2.py contain
+A Python code to find the greatest of 3 numbers entered by the user.
+
+main3.py contain
+A python code to check if the number entered by the user is multiple of 7 or not.
