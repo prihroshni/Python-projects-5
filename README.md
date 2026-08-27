@@ -14,9 +14,13 @@ A python code to check if the number entered by the user is multiple of 7 or not
 main4.py contain
 A python code to ask the user to enter names of their 3 favorite movies & store them in a list.
 
-main5.py
+main5.py Ccontain
 A Python code to count the Grade A students in tuple
 
 
-main6.py
+main6.py contain
 A python code to sort a values in a list 
+
+main7.py contain
+A python code to check if list contain a palindrom of elements or not 
+A palindrome is a word, number, phrase, or sequence of characters that reads the exact same forward and backward .
